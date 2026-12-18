@@ -2,6 +2,7 @@
 from langchain_chroma import Chroma
 from langchain_huggingface import HuggingFaceEmbeddings
 from langchain_ollama import OllamaLLM
+from groq import Groq
 
 
 # ==============================
@@ -39,7 +40,7 @@ vectorstore = Chroma(
 print("Loading local LLM...")
 
 llm = OllamaLLM(
-    model="llama3.2:3b",
+    model="openai/gpt-oss-120b",
     temperature=0
 )
 

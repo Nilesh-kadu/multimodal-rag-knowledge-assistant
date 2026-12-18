@@ -3,6 +3,7 @@ from io import BytesIO
 from pypdf import PdfReader
 import pymupdf
 import uuid
+from groq import Groq
 from PIL import Image, ImageEnhance, ImageOps
 import pytesseract
 
